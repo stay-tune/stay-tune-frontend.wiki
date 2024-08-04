@@ -1,12 +1,11 @@
 - eslint
-    - [airbnb / https://github.com/airbnb/javascript]
-    - react
-    - ts
-    - tailwind
-    - nextjs
-    - `@tanstack/eslint-plugin-query`: React Query를 팀 표준 기술 스택으로 합의하였기 때문에 패키지에 포함했습니다. Cypress, Storybook, Testing Library 플러그인도 같은 이유로 포함되었습니다.
-    - `eslint-plugin-jsx-a11y`: 개발자가 놓치기 쉬운 접근성 규칙들을 넣기 위해 포함하였습니다.
-    - `eslint-plugin-no-relative-import-paths`: 팀에서 import 사용 시 절대 경로를 사용하기로 합의하여 규칙으로 추가하였습니다.
+    - [airbnb](https://github.com/airbnb/javascript)
+        - airbnb/hooks (airbnb를 추가한다고 hooks도 설정되지 않음, airbnb npm사이트에 명시되어있음)
+        - [plugin:@typescript-eslint/recommended](https://typescript-eslint.io/packages/typescript-eslint)
+        - plugin:react/recommended
+        - plugin:jsx-a11y/recommended
+    - plugin:tailwindcss/recommended
+    - next/core-web-vitals
 - prettier 설정
     - 허스키
         - https://typicode.github.io/husky/get-started.html
