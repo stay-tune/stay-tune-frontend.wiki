@@ -1,4 +1,5 @@
 - eslint
+    - airbnb https://github.com/airbnb/javascript
     - react
     - ts
     - tailwind
