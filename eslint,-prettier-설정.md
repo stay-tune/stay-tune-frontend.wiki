@@ -6,7 +6,7 @@
         - plugin:jsx-a11y/recommended
     - plugin:tailwindcss/recommended
     - next/core-web-vitals
-    - prettier 
+    - plugin:prettier/recommended
         - eslint와 중복되는 설정은 prettier에서 알아서 꺼주는 역할을 함
 - prettier 설정
     - 허스키
