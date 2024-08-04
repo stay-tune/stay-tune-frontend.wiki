@@ -6,6 +6,8 @@
         - plugin:jsx-a11y/recommended
     - plugin:tailwindcss/recommended
     - next/core-web-vitals
+    - prettier 
+        - eslint와 중복되는 설정은 prettier에서 알아서 꺼주는 역할을 함
 - prettier 설정
     - 허스키
         - https://typicode.github.io/husky/get-started.html
