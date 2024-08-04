@@ -1,0 +1,13 @@
+- eslint
+    - react
+    - ts
+    - tailwind
+    - nextjs
+    - `@tanstack/eslint-plugin-query`: React Query를 팀 표준 기술 스택으로 합의하였기 때문에 패키지에 포함했습니다. Cypress, Storybook, Testing Library 플러그인도 같은 이유로 포함되었습니다.
+    - `eslint-plugin-jsx-a11y`: 개발자가 놓치기 쉬운 접근성 규칙들을 넣기 위해 포함하였습니다.
+    - `eslint-plugin-no-relative-import-paths`: 팀에서 import 사용 시 절대 경로를 사용하기로 합의하여 규칙으로 추가하였습니다.
+- prettier 설정
+    - 허스키
+        - https://typicode.github.io/husky/get-started.html
+    - 린트스테이지
+        - https://github.com/lint-staged/lint-staged
